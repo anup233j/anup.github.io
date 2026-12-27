@@ -311,6 +311,7 @@
       </a>
 
       <div class="hidden md:flex items-center gap-6 text-xs font-mono-tech uppercase tracking-widest text-[var(--text-secondary)]">
+        <a href="#hero" class="hover:text-[var(--text-primary)] transition-colors">Studio</a>
         <a href="#works" class="hover:text-[var(--text-primary)] transition-colors">Exhibition</a>
         <a href="#disciplines" class="hover:text-[var(--text-primary)] transition-colors">Disciplines</a>
         <a href="#uiux-lab" class="hover:text-[var(--text-primary)] transition-colors">UI/UX Lab</a>
@@ -348,20 +349,20 @@
   </header>
 
   <!-- =========================================================
-       HERO SECTION — INTERACTIVE THREE.JS LIQUID-RIBBON SCULPTURE
+       HERO SECTION — INTERACTIVE 3D STUDIO STAGE
        ========================================================= -->
   <section id="hero" class="relative min-h-screen w-full flex flex-col justify-between pt-28 pb-6 overflow-hidden">
-    <!-- Three.js WebGL Canvas (No Space / No Earth) -->
+    <!-- Three.js WebGL Canvas (Architectural Studio — No Space / No Earth) -->
     <div id="hero-canvas-container"></div>
 
-    <div class="relative z-10 max-w-7xl mx-auto w-full px-5 sm:px-8 pt-6 sm:pt-10 pointer-events-none select-none">
-      <div class="flex flex-wrap items-center gap-3 mb-5">
+    <div class="relative z-10 max-w-7xl mx-auto w-full px-5 sm:px-8 pt-2 sm:pt-4 pointer-events-none select-none">
+      <div class="flex flex-wrap items-center gap-3 mb-4">
         <span class="px-3 py-1 rounded-full glass-panel font-mono-tech text-[10px] sm:text-xs tracking-[0.18em] uppercase text-[var(--accent-gold)]">
           KINETIC SCULPTURE STUDIO // @ANUP.MOTION
         </span>
         <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#e61e5a]/15 border border-[#e61e5a]/40 font-mono-tech text-[10px] sm:text-xs tracking-wider uppercase text-[#e61e5a]">
           <span class="w-1.5 h-1.5 rounded-full bg-[#d4e157] animate-pulse"></span>
-          Expanding into UI/UX Systems
+          Evolving into UI &amp; UX Design
         </span>
       </div>
 
@@ -376,35 +377,43 @@
             </span>
           </span>
         </h1>
-        <p class="mt-5 max-w-xl text-sm sm:text-base text-[var(--text-secondary)] glass-panel rounded-2xl p-4 pointer-events-auto leading-relaxed">
-          Visual designer crafting Swiss-inspired editorial posters, tactile motion rhythms, and human-centered UI/UX prototypes. Drag the 3D liquid-ribbon sculpture or scrub the keyframe dock below.
+        <p class="mt-5 max-w-md text-sm sm:text-base text-[var(--text-secondary)] glass-panel rounded-2xl p-4 pointer-events-auto leading-relaxed">
+          Visual designer crafting Swiss-inspired editorial posters, tactile motion rhythms, and human-centered UI/UX systems built for clarity, emotion, and memorable digital storytelling.
         </p>
+        <div class="mt-5 flex flex-wrap items-center gap-3 pointer-events-auto">
+          <a href="#works" class="px-5 py-2.5 rounded-full bg-[#e61e5a] text-[#f5f2eb] font-mono-tech text-xs uppercase tracking-widest font-semibold hover:brightness-110 transition-all shadow-lg">
+            Explore Exhibition
+          </a>
+          <a href="#uiux-lab" class="px-5 py-2.5 rounded-full glass-panel border border-[var(--border-strong)] hover:border-[var(--text-primary)] font-mono-tech text-xs uppercase tracking-widest transition-colors">
+            UI/UX Blueprint Lab
+          </a>
+        </div>
       </div>
     </div>
 
-    <!-- Live Motion Keyframe Scrubber Dock -->
+    <!-- Minimal Motion Studio Control Dock -->
     <div class="relative z-20 max-w-5xl mx-auto w-full px-4 sm:px-8 mt-auto pt-8">
-      <div class="glass-panel rounded-3xl p-4 sm:p-5 shadow-2xl border border-[var(--border-strong)]">
-        <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4">
-          <div class="flex items-center gap-3">
+      <div class="glass-panel rounded-3xl px-4 sm:px-6 py-4 shadow-2xl border border-[var(--border-strong)]">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+          <div class="flex items-center gap-3 shrink-0">
             <button id="scrubber-play-btn" type="button"
-              class="w-10 h-10 rounded-full bg-[#e61e5a] text-[#f5f2eb] flex items-center justify-center hover:scale-105 transition-transform shadow-lg"
+              class="w-9 h-9 rounded-full bg-[#e61e5a] text-[#f5f2eb] flex items-center justify-center hover:scale-105 transition-transform shadow-lg"
               aria-label="Play or Pause Motion">
-              <svg id="icon-pause" class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+              <svg id="icon-pause" class="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 24 24">
                 <rect x="6" y="4" width="4" height="16" rx="1" />
                 <rect x="14" y="4" width="4" height="16" rx="1" />
               </svg>
-              <svg id="icon-play" class="w-4 h-4 hidden" fill="currentColor" viewBox="0 0 24 24">
+              <svg id="icon-play" class="w-3.5 h-3.5 hidden" fill="currentColor" viewBox="0 0 24 24">
                 <path d="M8 5v14l11-7z" />
               </svg>
             </button>
             <div>
               <div class="font-mono-tech text-[10px] uppercase tracking-widest text-[var(--text-muted)]">Keyframe Scrubber</div>
-              <div id="timecode-display" class="font-mono-tech text-sm sm:text-base font-semibold text-[var(--accent-chartreuse)]">00:00f / 04:00f</div>
+              <div id="timecode-display" class="font-mono-tech text-xs sm:text-sm font-semibold text-[var(--accent-chartreuse)]">00:00f / 04:00f</div>
             </div>
           </div>
 
-          <div class="flex-1 flex flex-col gap-1.5">
+          <div class="flex-1 flex flex-col gap-1">
             <div class="flex justify-between text-[10px] font-mono-tech text-[var(--text-muted)] px-0.5">
               <span>00:00f</span><span>01:00f</span><span>02:00f</span><span>03:00f</span><span>04:00f</span>
             </div>
@@ -412,19 +421,12 @@
               class="studio-slider w-full" aria-label="Motion Keyframe Scrubber" />
           </div>
 
-          <div class="flex flex-wrap items-center gap-2 sm:gap-3">
-            <div class="flex items-center bg-[var(--bg-secondary)] rounded-full p-1 border border-[var(--border-subtle)]">
-              <button type="button" class="easing-btn active px-2.5 py-1 rounded-full text-[11px] font-mono-tech transition-all bg-[#d4e157] text-[#0a0a0c] font-semibold" data-easing="elastic">Elastic</button>
-              <button type="button" class="easing-btn px-2.5 py-1 rounded-full text-[11px] font-mono-tech transition-all text-[var(--text-secondary)] hover:text-[var(--text-primary)]" data-easing="liquid">Liquid</button>
-              <button type="button" class="easing-btn px-2.5 py-1 rounded-full text-[11px] font-mono-tech transition-all text-[var(--text-secondary)] hover:text-[var(--text-primary)]" data-easing="snap">Kinetic</button>
-            </div>
-
-            <div class="flex items-center gap-2 pl-1">
-              <span class="font-mono-tech text-[10px] uppercase tracking-wider text-[var(--text-muted)]">Amp</span>
-              <input id="amplitude-slider" type="range" min="0.2" max="2.4" value="1.1" step="0.05"
-                class="studio-slider w-20" aria-label="Wave Amplitude" />
-            </div>
-          </div>
+          <button id="sound-toggle-btn" type="button"
+            class="shrink-0 self-end sm:self-center px-3 py-1.5 rounded-full border border-[var(--border-subtle)] hover:border-[var(--border-strong)] font-mono-tech text-[11px] text-[var(--text-primary)] flex items-center gap-1.5 transition-colors"
+            aria-label="Toggle Sound FX">
+            <span id="sound-icon">🔊</span>
+            <span class="hidden sm:inline" id="sound-label">SFX On</span>
+          </button>
         </div>
       </div>
     </div>
@@ -1849,19 +1851,33 @@
       document.querySelectorAll('.reveal-up').forEach((el) => revealObserver.observe(el));
 
       /* ---------------------------------------------------------
-         THREE.JS LIQUID-RIBBON 3D SCULPTURE (NO SPACE / NO EARTH)
+         THREE.JS INTERACTIVE 3D STUDIO SCULPTURE (CLICK & DRAG-SPIN)
          --------------------------------------------------------- */
-      const motionState = {
+      const robotState = {
+        awake: false,
+        openAmount: 0,       // 0 = dormant/closed, 1 = wide awake
+        targetOpen: 0,
+        blinkAmount: 1,      // 1 = open, 0 = blinked shut
+        nextBlinkTime: 3.5,
+        blinkTimer: 0,
+        isBlinking: false,
         playing: true,
         frame: 0,
-        easing: 'elastic',
-        amplitude: 1.1,
+        soundEnabled: true,
         mouseX: 0,
         mouseY: 0,
+        hoveringRobot: false,
+        pulseWave: 0,
+        // Drag-to-rotate with continuous momentum
         isDragging: false,
-        dragRotX: 0,
-        dragRotY: 0,
-        pulse: 0
+        dragDistance: 0,
+        lastPointerX: 0,
+        lastPointerY: 0,
+        rotY: 0,
+        rotX: 0,
+        velY: 0,
+        velX: 0,
+        cruiseVelY: 0.0035 // Gentle continuous spin in the user's last spun direction
       };
 
       const scrubberInput = document.getElementById('timeline-scrubber');
@@ -1870,6 +1886,65 @@
       const iconPlay = document.getElementById('icon-play');
       const heroWord1 = document.getElementById('hero-word-1');
       const heroWord2 = document.getElementById('hero-word-2');
+      const soundToggleBtn = document.getElementById('sound-toggle-btn');
+      const soundIcon = document.getElementById('sound-icon');
+      const soundLabel = document.getElementById('sound-label');
+
+      /* Subtle Web Audio API Synthesized Mechanical Servo & Chime */
+      let audioCtx = null;
+      function playRobotChime(isWaking) {
+        if (!robotState.soundEnabled) return;
+        try {
+          const AudioContextClass = window.AudioContext || window.webkitAudioContext;
+          if (!AudioContextClass) return;
+          if (!audioCtx) audioCtx = new AudioContextClass();
+          if (audioCtx.state === 'suspended') audioCtx.resume();
+
+          const now = audioCtx.currentTime;
+
+          // 1. Soft mechanical servo sweep
+          const servoOsc = audioCtx.createOscillator();
+          const servoGain = audioCtx.createGain();
+          servoOsc.type = 'triangle';
+          servoOsc.frequency.setValueAtTime(isWaking ? 140 : 280, now);
+          servoOsc.frequency.exponentialRampToValueAtTime(isWaking ? 320 : 110, now + 0.18);
+          servoGain.gain.setValueAtTime(0.001, now);
+          servoGain.gain.linearRampToValueAtTime(0.06, now + 0.04);
+          servoGain.gain.exponentialRampToValueAtTime(0.0001, now + 0.22);
+          servoOsc.connect(servoGain);
+          servoGain.connect(audioCtx.destination);
+          servoOsc.start(now);
+          servoOsc.stop(now + 0.24);
+
+          // 2. Classy harmonic studio chime
+          const notes = isWaking ? [523.25, 659.25, 783.99] : [587.33, 440.0];
+          notes.forEach((freq, idx) => {
+            const osc = audioCtx.createOscillator();
+            const gain = audioCtx.createGain();
+            osc.type = 'sine';
+            const start = now + idx * 0.055;
+            osc.frequency.setValueAtTime(freq, start);
+            gain.gain.setValueAtTime(0.0001, start);
+            gain.gain.linearRampToValueAtTime(0.055, start + 0.02);
+            gain.gain.exponentialRampToValueAtTime(0.0001, start + 0.36);
+            osc.connect(gain);
+            gain.connect(audioCtx.destination);
+            osc.start(start);
+            osc.stop(start + 0.38);
+          });
+        } catch (err) { /* ignore audio errors */ }
+      }
+
+      function toggleRobotAwake() {
+        robotState.awake = !robotState.awake;
+        robotState.targetOpen = robotState.awake ? 1 : 0;
+        if (robotState.awake) {
+          robotState.pulseWave = 1.0;
+          robotState.blinkTimer = 0;
+          robotState.nextBlinkTime = 2.8 + Math.random() * 2.0;
+        }
+        playRobotChime(robotState.awake);
+      }
 
       function formatTimecode(frame) {
         const total = Math.floor(frame);
@@ -1878,36 +1953,40 @@
         return `0${sec}:${rem < 10 ? '0' : ''}${rem}f / 04:00f`;
       }
 
+      /* Minimal Dock Controls */
+      soundToggleBtn.addEventListener('click', () => {
+        robotState.soundEnabled = !robotState.soundEnabled;
+        soundIcon.textContent = robotState.soundEnabled ? '🔊' : '🔇';
+        soundLabel.textContent = robotState.soundEnabled ? 'SFX On' : 'Muted';
+      });
+
       document.getElementById('scrubber-play-btn').addEventListener('click', () => {
-        motionState.playing = !motionState.playing;
-        iconPause.classList.toggle('hidden', !motionState.playing);
-        iconPlay.classList.toggle('hidden', motionState.playing);
+        robotState.playing = !robotState.playing;
+        iconPause.classList.toggle('hidden', !robotState.playing);
+        iconPlay.classList.toggle('hidden', robotState.playing);
       });
 
       scrubberInput.addEventListener('input', (e) => {
-        motionState.playing = false;
+        robotState.playing = false;
         iconPause.classList.add('hidden');
         iconPlay.classList.remove('hidden');
-        motionState.frame = parseFloat(e.target.value);
-        timecodeDisplay.textContent = formatTimecode(motionState.frame);
+        robotState.frame = parseFloat(e.target.value);
+        timecodeDisplay.textContent = formatTimecode(robotState.frame);
       });
 
-      document.getElementById('amplitude-slider').addEventListener('input', (e) => {
-        motionState.amplitude = parseFloat(e.target.value);
-      });
-
-      document.querySelectorAll('.easing-btn').forEach((btn) => {
-        btn.addEventListener('click', () => {
-          document.querySelectorAll('.easing-btn').forEach((b) => {
-            b.classList.remove('active', 'bg-[#d4e157]', 'text-[#0a0a0c]', 'font-semibold');
-            b.classList.add('text-[var(--text-secondary)]');
-          });
-          btn.classList.add('active', 'bg-[#d4e157]', 'text-[#0a0a0c]', 'font-semibold');
-          btn.classList.remove('text-[var(--text-secondary)]');
-          motionState.easing = btn.getAttribute('data-easing');
-          motionState.pulse = 1.0;
-        });
-      });
+      function createShadowTexture() {
+        const c = document.createElement('canvas');
+        c.width = 256;
+        c.height = 256;
+        const ctx = c.getContext('2d');
+        const grad = ctx.createRadialGradient(128, 128, 12, 128, 128, 120);
+        grad.addColorStop(0, 'rgba(0,0,0,0.58)');
+        grad.addColorStop(0.55, 'rgba(0,0,0,0.22)');
+        grad.addColorStop(1, 'rgba(0,0,0,0)');
+        ctx.fillStyle = grad;
+        ctx.fillRect(0, 0, 256, 256);
+        return new THREE.CanvasTexture(c);
+      }
 
       function initHero3D() {
         const container = document.getElementById('hero-canvas-container');
@@ -1921,101 +2000,379 @@
         }
 
         const scene = new THREE.Scene();
-        const camera = new THREE.PerspectiveCamera(42, container.clientWidth / container.clientHeight, 0.1, 100);
-        camera.position.set(0, 0.2, 8.2);
+        const camera = new THREE.PerspectiveCamera(40, container.clientWidth / container.clientHeight, 0.1, 100);
+        camera.position.set(0, 0.35, 8.2);
 
         renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
         renderer.setSize(container.clientWidth, container.clientHeight);
         container.appendChild(renderer.domElement);
 
-        const ambientLight = new THREE.AmbientLight(0xf5f2eb, 0.6);
+        /* Architectural Studio Lighting */
+        const ambientLight = new THREE.AmbientLight(0xf5f2eb, 0.65);
         scene.add(ambientLight);
-        const keyLight = new THREE.DirectionalLight(0xe61e5a, 2.3);
-        keyLight.position.set(5, 6, 5);
+
+        const keyLight = new THREE.DirectionalLight(0xffffff, 1.55);
+        keyLight.position.set(4.5, 7, 6);
         scene.add(keyLight);
-        const rimLight = new THREE.PointLight(0x9d7bff, 2.4, 25);
-        rimLight.position.set(-6, -2, 4);
-        scene.add(rimLight);
-        const limeLight = new THREE.PointLight(0xd4e157, 1.9, 25);
-        limeLight.position.set(3, -5, 6);
-        scene.add(limeLight);
 
-        const sculptureGroup = new THREE.Group();
-        sculptureGroup.position.set(container.clientWidth < 768 ? 0 : 1.3, -0.1, 0);
-        scene.add(sculptureGroup);
+        const fillLight = new THREE.DirectionalLight(0x9fb8ff, 0.75);
+        fillLight.position.set(-5.5, 2, 4);
+        scene.add(fillLight);
 
-        const ribbonGeo = new THREE.TorusKnotGeometry(1.72, 0.4, 200, 32, 2, 3);
-        const basePositions = new Float32Array(ribbonGeo.attributes.position.array);
-        const ribbonMat = new THREE.MeshPhysicalMaterial({
-          color: 0xe61e5a,
-          emissive: 0x1b0610,
-          roughness: 0.14,
-          metalness: 0.78,
+        const accentRimLight = new THREE.PointLight(0xe61e5a, 2.2, 18);
+        accentRimLight.position.set(3.2, 2.2, -2.5);
+        scene.add(accentRimLight);
+
+        const underGlowLight = new THREE.PointLight(0xe61e5a, 0.85, 12);
+        underGlowLight.position.set(1.5, -2.4, 2);
+        scene.add(underGlowLight);
+
+        /* Materials Strictly Matched to Website Editorial Aesthetic */
+        const shellMat = new THREE.MeshPhysicalMaterial({
+          color: 0x22232b,
+          roughness: 0.34,
+          metalness: 0.55,
+          clearcoat: 0.45,
+          clearcoatRoughness: 0.25
+        });
+
+        const trimMat = new THREE.MeshPhysicalMaterial({
+          color: 0x3b3d4a,
+          roughness: 0.28,
+          metalness: 0.82
+        });
+
+        const jointMat = new THREE.MeshStandardMaterial({
+          color: 0x121318,
+          roughness: 0.5,
+          metalness: 0.7
+        });
+
+        const visorMat = new THREE.MeshPhysicalMaterial({
+          color: 0x050508,
+          roughness: 0.05,
+          metalness: 0.2,
           clearcoat: 1.0,
-          clearcoatRoughness: 0.1
+          clearcoatRoughness: 0.04
         });
-        const ribbonMesh = new THREE.Mesh(ribbonGeo, ribbonMat);
-        sculptureGroup.add(ribbonMesh);
 
-        const wireMat = new THREE.MeshBasicMaterial({ color: 0xd4e157, wireframe: true, transparent: true, opacity: 0.13 });
-        const wireMesh = new THREE.Mesh(ribbonGeo, wireMat);
-        wireMesh.scale.setScalar(1.015);
-        sculptureGroup.add(wireMesh);
+        const lidMat = new THREE.MeshStandardMaterial({
+          color: 0x0d0e13,
+          roughness: 0.35,
+          metalness: 0.65
+        });
 
-        // Floating Translucent Acrylic Frames
-        const framesGroup = new THREE.Group();
-        sculptureGroup.add(framesGroup);
-        const acrylicMat = new THREE.MeshPhysicalMaterial({ color: 0xf5f2eb, transparent: true, opacity: 0.08, side: THREE.DoubleSide });
-        const edgeMat = new THREE.LineBasicMaterial({ color: 0xd9a154, transparent: true, opacity: 0.6 });
+        const accentGlowMat = new THREE.MeshStandardMaterial({
+          color: 0xe61e5a,
+          emissive: 0xe61e5a,
+          emissiveIntensity: 1.4,
+          roughness: 0.2
+        });
+
+        const eyeIrisMat = new THREE.MeshBasicMaterial({ color: 0xe61e5a });
+        const eyePupilMat = new THREE.MeshBasicMaterial({ color: 0xf5f2eb });
+        const slitMat = new THREE.MeshBasicMaterial({ color: 0xe61e5a, transparent: true, opacity: 0.55 });
+        const pulseRingMat = new THREE.MeshBasicMaterial({ color: 0xe61e5a, transparent: true, opacity: 0, side: THREE.DoubleSide });
+
+        /* Robot Root Container (Positioned right on desktop, centered on mobile) */
+        const robotRoot = new THREE.Group();
+        const isMobile = container.clientWidth < 768;
+        robotRoot.position.set(isMobile ? 0 : 1.55, -0.15, 0);
+        scene.add(robotRoot);
+
+        /* Soft Ground Contact Shadow & Pedestal Ring */
+        const shadowPlane = new THREE.Mesh(
+          new THREE.PlaneGeometry(3.8, 3.8),
+          new THREE.MeshBasicMaterial({ map: createShadowTexture(), transparent: true, depthWrite: false })
+        );
+        shadowPlane.rotation.x = -Math.PI / 2;
+        shadowPlane.position.y = -2.45;
+        robotRoot.add(shadowPlane);
+
+        const pedestalRing = new THREE.Mesh(
+          new THREE.RingGeometry(1.38, 1.42, 64),
+          new THREE.MeshBasicMaterial({ color: 0xe61e5a, transparent: true, opacity: 0.24, side: THREE.DoubleSide })
+        );
+        pedestalRing.rotation.x = -Math.PI / 2;
+        pedestalRing.position.y = -2.44;
+        robotRoot.add(pedestalRing);
+
+        /* Hovering Body Group */
+        const bodyGroup = new THREE.Group();
+        robotRoot.add(bodyGroup);
+
+        /* ---------------- HEAD GROUP ---------------- */
+        const headGroup = new THREE.Group();
+        headGroup.position.set(0, 1.15, 0);
+        bodyGroup.add(headGroup);
+
+        // Sculpted Rounded-Capsule Outer Head Shell
+        const headShell = new THREE.Mesh(new THREE.SphereGeometry(1.06, 48, 36), shellMat);
+        headShell.scale.set(1.18, 0.86, 0.96);
+        headGroup.add(headShell);
+
+        // Recessed Glossy Obsidian Visor Faceplate
+        const visorMesh = new THREE.Mesh(new THREE.SphereGeometry(0.98, 40, 32), visorMat);
+        visorMesh.scale.set(1.08, 0.68, 0.55);
+        visorMesh.position.set(0, 0.0, 0.52);
+        headGroup.add(visorMesh);
+
+        // Minimal Tactile Twin-Fin Crown Crest
+        [-0.22, 0.22].forEach((xOff) => {
+          const fin = new THREE.Mesh(new THREE.BoxGeometry(0.08, 0.34, 0.56), trimMat);
+          fin.position.set(xOff, 0.96, -0.05);
+          fin.rotation.x = -0.18;
+          headGroup.add(fin);
+        });
+
+        // Dual Stylized Side Audio / Ear-Cup Nodes with Accent Rings
+        [-1.24, 1.24].forEach((xPos) => {
+          const earCup = new THREE.Mesh(new THREE.CylinderGeometry(0.32, 0.36, 0.24, 32), trimMat);
+          earCup.rotation.z = Math.PI / 2;
+          earCup.position.set(xPos, 0.0, 0.0);
+          headGroup.add(earCup);
+
+          const earRing = new THREE.Mesh(new THREE.TorusGeometry(0.26, 0.032, 16, 40), accentGlowMat);
+          earRing.rotation.y = Math.PI / 2;
+          earRing.position.set(xPos + (xPos > 0 ? 0.12 : -0.12), 0.0, 0.0);
+          headGroup.add(earRing);
+        });
+
+        /* ---------------- EYES & MECHANICAL SHUTTER LIDS ---------------- */
+        const eyesRig = new THREE.Group();
+        eyesRig.position.set(0, 0.02, 1.03);
+        headGroup.add(eyesRig);
+
+        const eyePupilGroups = [];
+        const upperLids = [];
+        const lowerLids = [];
+        const standbySlits = [];
+
+        [-0.39, 0.39].forEach((xPos) => {
+          const eyeSocket = new THREE.Group();
+          eyeSocket.position.set(xPos, 0, 0);
+          eyesRig.add(eyeSocket);
+
+          // Multi-layered Holographic Eye Assembly (tracks cursor)
+          const pupilGroup = new THREE.Group();
+          eyeSocket.add(pupilGroup);
+
+          const outerIris = new THREE.Mesh(new THREE.RingGeometry(0.16, 0.21, 36), eyeIrisMat);
+          pupilGroup.add(outerIris);
+
+          const innerIris = new THREE.Mesh(new THREE.RingGeometry(0.09, 0.125, 32), eyeIrisMat);
+          innerIris.position.z = 0.01;
+          pupilGroup.add(innerIris);
+
+          const pupilCore = new THREE.Mesh(new THREE.CircleGeometry(0.068, 28), eyePupilMat);
+          pupilCore.position.z = 0.015;
+          pupilGroup.add(pupilCore);
+
+          // Specular Catchlight
+          const catchlight = new THREE.Mesh(new THREE.CircleGeometry(0.024, 16), eyePupilMat);
+          catchlight.position.set(0.055, 0.055, 0.022);
+          pupilGroup.add(catchlight);
+
+          eyePupilGroups.push(pupilGroup);
+
+          // Mechanical Upper & Lower Shutter Eyelids
+          const upperLid = new THREE.Mesh(new THREE.BoxGeometry(0.48, 0.26, 0.05), lidMat);
+          upperLid.position.set(0, 0.125, 0.045);
+          eyeSocket.add(upperLid);
+          upperLids.push(upperLid);
+
+          const lowerLid = new THREE.Mesh(new THREE.BoxGeometry(0.48, 0.26, 0.05), lidMat);
+          lowerLid.position.set(0, -0.125, 0.045);
+          eyeSocket.add(lowerLid);
+          lowerLids.push(lowerLid);
+
+          // Dormant Standby Glowing Slit
+          const slit = new THREE.Mesh(new THREE.PlaneGeometry(0.36, 0.024), slitMat);
+          slit.position.set(0, 0, 0.075);
+          eyeSocket.add(slit);
+          standbySlits.push(slit);
+        });
+
+        /* ---------------- SEGMENTED NECK JOINT ---------------- */
+        for (let i = 0; i < 3; i++) {
+          const collar = new THREE.Mesh(new THREE.CylinderGeometry(0.32 - i * 0.03, 0.34 - i * 0.03, 0.1, 28), jointMat);
+          collar.position.set(0, 0.28 - i * 0.13, 0);
+          bodyGroup.add(collar);
+        }
+
+        /* ---------------- SCULPTED TORSO & CHEST CORE ---------------- */
+        const torsoGroup = new THREE.Group();
+        torsoGroup.position.set(0, -0.65, 0);
+        bodyGroup.add(torsoGroup);
+
+        const torsoUpper = new THREE.Mesh(new THREE.CylinderGeometry(0.84, 0.56, 1.32, 40), shellMat);
+        torsoUpper.scale.set(1.08, 1, 0.76);
+        torsoGroup.add(torsoUpper);
+
+        const chestPlate = new THREE.Mesh(new THREE.BoxGeometry(0.92, 0.78, 0.24), trimMat);
+        chestPlate.position.set(0, 0.12, 0.54);
+        torsoGroup.add(chestPlate);
+
+        // Recessed Glowing Geometric Power Core
+        const coreBezel = new THREE.Mesh(new THREE.TorusGeometry(0.22, 0.04, 16, 6), jointMat);
+        coreBezel.position.set(0, 0.14, 0.67);
+        torsoGroup.add(coreBezel);
+
+        const chestCore = new THREE.Mesh(new THREE.CylinderGeometry(0.17, 0.17, 0.06, 6), accentGlowMat);
+        chestCore.rotation.x = Math.PI / 2;
+        chestCore.position.set(0, 0.14, 0.66);
+        torsoGroup.add(chestCore);
+
+        // Expanding Energy Pulse Ring (on Wake)
+        const pulseRing = new THREE.Mesh(new THREE.RingGeometry(0.2, 0.26, 40), pulseRingMat);
+        pulseRing.position.set(0, 0.14, 0.72);
+        torsoGroup.add(pulseRing);
+
+        // Tapered Lower Pelvis Hover Base
+        const hoverBase = new THREE.Mesh(new THREE.SphereGeometry(0.56, 32, 24), trimMat);
+        hoverBase.scale.set(1.0, 0.55, 0.75);
+        hoverBase.position.set(0, -0.78, 0);
+        torsoGroup.add(hoverBase);
+
+        const hoverEmitter = new THREE.Mesh(new THREE.TorusGeometry(0.32, 0.035, 16, 36), accentGlowMat);
+        hoverEmitter.rotation.x = Math.PI / 2;
+        hoverEmitter.position.set(0, -1.04, 0);
+        torsoGroup.add(hoverEmitter);
+
+        /* ---------------- EXPANDING SHOULDER PAULDRONS & FLOATING ARMS ---------------- */
+        const leftShoulder = new THREE.Group();
+        leftShoulder.position.set(-1.12, 0.48, 0);
+        torsoGroup.add(leftShoulder);
+
+        const rightShoulder = new THREE.Group();
+        rightShoulder.position.set(1.12, 0.48, 0);
+        torsoGroup.add(rightShoulder);
+
         [
-          { w: 2.6, h: 3.4, pos: [-2.6, 1.1, -1.5], rot: [0.15, 0.4, -0.1] },
-          { w: 2.1, h: 2.7, pos: [2.7, -1.2, -1.2], rot: [-0.1, -0.35, 0.12] }
-        ].forEach((cfg) => {
-          const planeGeo = new THREE.PlaneGeometry(cfg.w, cfg.h);
-          const mesh = new THREE.Mesh(planeGeo, acrylicMat);
-          mesh.add(new THREE.LineSegments(new THREE.EdgesGeometry(planeGeo), edgeMat));
-          mesh.position.set(...cfg.pos);
-          mesh.rotation.set(...cfg.rot);
-          framesGroup.add(mesh);
+          { group: leftShoulder, dir: -1 },
+          { group: rightShoulder, dir: 1 }
+        ].forEach(({ group, dir }) => {
+          const pauldron = new THREE.Mesh(new THREE.SphereGeometry(0.36, 28, 22), shellMat);
+          pauldron.scale.set(1.1, 0.82, 0.9);
+          group.add(pauldron);
+
+          const pauldronTrim = new THREE.Mesh(new THREE.TorusGeometry(0.28, 0.024, 12, 32), accentGlowMat);
+          pauldronTrim.rotation.y = Math.PI / 2;
+          pauldronTrim.position.set(dir * 0.22, 0, 0);
+          group.add(pauldronTrim);
+
+          const upperArm = new THREE.Mesh(new THREE.CylinderGeometry(0.13, 0.11, 0.72, 20), trimMat);
+          upperArm.position.set(dir * 0.08, -0.58, 0.05);
+          upperArm.rotation.z = dir * 0.14;
+          group.add(upperArm);
+
+          const forearm = new THREE.Mesh(new THREE.CylinderGeometry(0.11, 0.09, 0.62, 20), shellMat);
+          forearm.position.set(dir * 0.16, -1.18, 0.22);
+          forearm.rotation.x = -0.35;
+          group.add(forearm);
+
+          const hand = new THREE.Mesh(new THREE.SphereGeometry(0.12, 18, 16), trimMat);
+          hand.position.set(dir * 0.18, -1.52, 0.34);
+          group.add(hand);
         });
 
-        // Animated 3D Bezier Curve
-        const bezierCurve = new THREE.CubicBezierCurve3(
-          new THREE.Vector3(-4.2, -1.8, -0.5),
-          new THREE.Vector3(-1.4, 3.2, 1.8),
-          new THREE.Vector3(1.8, -3.0, 1.6),
-          new THREE.Vector3(4.2, 1.8, -0.8)
-        );
-        const curveLine = new THREE.Line(
-          new THREE.BufferGeometry().setFromPoints(bezierCurve.getPoints(72)),
-          new THREE.LineBasicMaterial({ color: 0xd4e157, transparent: true, opacity: 0.5 })
-        );
-        sculptureGroup.add(curveLine);
-
-        const bead1 = new THREE.Mesh(new THREE.SphereGeometry(0.11, 14, 14), new THREE.MeshBasicMaterial({ color: 0xd4e157 }));
-        const bead2 = new THREE.Mesh(new THREE.SphereGeometry(0.11, 14, 14), new THREE.MeshBasicMaterial({ color: 0xe61e5a }));
-        sculptureGroup.add(bead1, bead2);
-
+        /* Theme Sync (Obsidian Studio ↔ Gallery Paper Editorial Palette) */
         window.updateThreeTheme = function (theme) {
-          ambientLight.intensity = theme === 'light' ? 1.0 : 0.6;
-          wireMat.color.setHex(theme === 'light' ? 0x141416 : 0xd4e157);
-          wireMat.opacity = theme === 'light' ? 0.08 : 0.13;
-          acrylicMat.color.setHex(theme === 'light' ? 0x141416 : 0xf5f2eb);
-          acrylicMat.opacity = theme === 'light' ? 0.05 : 0.08;
+          const isLight = theme === 'light';
+          const accentCol = new THREE.Color(isLight ? 0xd81b54 : 0xe61e5a);
+
+          accentGlowMat.color.copy(accentCol);
+          accentGlowMat.emissive.copy(accentCol);
+          eyeIrisMat.color.copy(accentCol);
+          slitMat.color.copy(accentCol);
+          pulseRingMat.color.copy(accentCol);
+          pedestalRing.material.color.copy(accentCol);
+          accentRimLight.color.copy(accentCol);
+          underGlowLight.color.copy(accentCol);
+
+          if (isLight) {
+            shellMat.color.setHex(0xf3efe6);
+            shellMat.roughness = 0.22;
+            shellMat.metalness = 0.18;
+            trimMat.color.setHex(0x4b4e5a);
+            ambientLight.intensity = 1.05;
+            keyLight.intensity = 1.35;
+          } else {
+            shellMat.color.setHex(0x22232b);
+            shellMat.roughness = 0.34;
+            shellMat.metalness = 0.55;
+            trimMat.color.setHex(0x3b3d4a);
+            ambientLight.intensity = 0.65;
+            keyLight.intensity = 1.55;
+          }
         };
 
-        let prevX = 0, prevY = 0;
-        container.addEventListener('mousedown', (e) => { motionState.isDragging = true; prevX = e.clientX; prevY = e.clientY; motionState.pulse = 0.85; });
-        window.addEventListener('mouseup', () => { motionState.isDragging = false; });
-        window.addEventListener('mousemove', (e) => {
-          motionState.mouseX = (e.clientX / window.innerWidth) * 2 - 1;
-          motionState.mouseY = -(e.clientY / window.innerHeight) * 2 + 1;
-          if (motionState.isDragging) {
-            motionState.dragRotY += (e.clientX - prevX) * 0.008;
-            motionState.dragRotX += (e.clientY - prevY) * 0.008;
-            prevX = e.clientX;
-            prevY = e.clientY;
+        /* Raycaster + Pointer Drag-to-Rotate with Continuous Momentum */
+        const raycaster = new THREE.Raycaster();
+        const pointer = new THREE.Vector2();
+
+        function checkRobotHit(clientX, clientY) {
+          const rect = renderer.domElement.getBoundingClientRect();
+          pointer.x = ((clientX - rect.left) / rect.width) * 2 - 1;
+          pointer.y = -((clientY - rect.top) / rect.height) * 2 + 1;
+          raycaster.setFromCamera(pointer, camera);
+          return raycaster.intersectObjects(bodyGroup.children, true).length > 0;
+        }
+
+        renderer.domElement.style.touchAction = 'none';
+
+        renderer.domElement.addEventListener('pointerdown', (e) => {
+          robotState.isDragging = true;
+          robotState.dragDistance = 0;
+          robotState.lastPointerX = e.clientX;
+          robotState.lastPointerY = e.clientY;
+          renderer.domElement.style.cursor = 'grabbing';
+          if (renderer.domElement.setPointerCapture) {
+            try { renderer.domElement.setPointerCapture(e.pointerId); } catch (err) {}
           }
+        });
+
+        window.addEventListener('pointermove', (e) => {
+          robotState.mouseX = (e.clientX / window.innerWidth) * 2 - 1;
+          robotState.mouseY = -(e.clientY / window.innerHeight) * 2 + 1;
+
+          if (robotState.isDragging) {
+            const dx = e.clientX - robotState.lastPointerX;
+            const dy = e.clientY - robotState.lastPointerY;
+            robotState.dragDistance += Math.hypot(dx, dy);
+            robotState.lastPointerX = e.clientX;
+            robotState.lastPointerY = e.clientY;
+
+            // Rotate freely on Y (360°) & subtle clamped tilt on X
+            const deltaY = dx * 0.011;
+            const deltaX = dy * 0.007;
+            robotState.rotY += deltaY;
+            robotState.rotX = Math.max(-0.48, Math.min(0.48, robotState.rotX + deltaX));
+
+            // Capture rotational momentum & continuous spin direction
+            robotState.velY = deltaY;
+            robotState.velX = deltaX;
+            if (Math.abs(deltaY) > 0.001) {
+              robotState.cruiseVelY = Math.sign(deltaY) * 0.0045;
+            }
+          } else {
+            const hit = checkRobotHit(e.clientX, e.clientY);
+            robotState.hoveringRobot = hit;
+            renderer.domElement.style.cursor = hit ? 'grab' : 'default';
+          }
+        });
+
+        window.addEventListener('pointerup', (e) => {
+          if (!robotState.isDragging) return;
+          robotState.isDragging = false;
+
+          // Cleanly distinguish a click (< 6px drag) from a rotation drag (>= 6px)
+          if (robotState.dragDistance < 6 && checkRobotHit(e.clientX, e.clientY)) {
+            toggleRobotAwake();
+          }
+
+          const hit = checkRobotHit(e.clientX, e.clientY);
+          renderer.domElement.style.cursor = hit ? 'grab' : 'default';
         });
 
         window.addEventListener('resize', () => {
@@ -2024,55 +2381,131 @@
           camera.aspect = w / h;
           camera.updateProjectionMatrix();
           renderer.setSize(w, h);
-          sculptureGroup.position.x = w < 768 ? 0 : 1.3;
+          robotRoot.position.x = w < 768 ? 0 : 1.55;
         });
+
+        /* Main 60fps Animation Loop */
+        const clock = new THREE.Clock();
 
         function animate() {
           requestAnimationFrame(animate);
-          if (motionState.playing) {
-            motionState.frame = (motionState.frame + 0.35) % 120;
-            scrubberInput.value = motionState.frame.toFixed(1);
-            timecodeDisplay.textContent = formatTimecode(motionState.frame);
+          const dt = Math.min(clock.getDelta(), 0.05);
+          const elapsed = clock.getElapsedTime();
+
+          // Keyframe scrubber progression
+          if (robotState.playing) {
+            robotState.frame = (robotState.frame + 0.35) % 120;
+            scrubberInput.value = robotState.frame.toFixed(1);
+            timecodeDisplay.textContent = formatTimecode(robotState.frame);
+          }
+          const scrubAngle = (robotState.frame / 120) * Math.PI * 2;
+
+          // Smooth springy eye-opening transition
+          robotState.openAmount += (robotState.targetOpen - robotState.openAmount) * Math.min(1, dt * 9.5);
+
+          // Natural Blinking while awake
+          if (robotState.awake && robotState.openAmount > 0.85) {
+            robotState.blinkTimer += dt;
+            if (!robotState.isBlinking && robotState.blinkTimer >= robotState.nextBlinkTime) {
+              robotState.isBlinking = true;
+              robotState.blinkTimer = 0;
+            }
+            if (robotState.isBlinking) {
+              const blinkDur = 0.16;
+              const p = robotState.blinkTimer / blinkDur;
+              if (p < 0.5) robotState.blinkAmount = 1 - p * 2;
+              else if (p < 1.0) robotState.blinkAmount = (p - 0.5) * 2;
+              else {
+                robotState.blinkAmount = 1;
+                robotState.isBlinking = false;
+                robotState.blinkTimer = 0;
+                robotState.nextBlinkTime = 3.2 + Math.random() * 2.2;
+              }
+            }
+          } else {
+            robotState.blinkAmount = 1;
+            robotState.isBlinking = false;
           }
 
-          const t = (motionState.frame / 120) * Math.PI * 2;
-          const amp = motionState.amplitude;
+          const effectiveOpen = robotState.openAmount * robotState.blinkAmount;
 
-          let easeFactor = 1;
-          if (motionState.easing === 'elastic') easeFactor = 1 + Math.sin(t * 3) * 0.15 * amp;
-          else if (motionState.easing === 'liquid') easeFactor = 1 + Math.cos(t * 2) * 0.12 * amp;
-          else if (motionState.easing === 'snap') easeFactor = 1 + Math.pow(Math.sin(t * 2), 3) * 0.2 * amp;
+          // Mechanical Shutter Eyelids Slide Open/Closed
+          upperLids.forEach((lid) => {
+            lid.position.y = 0.125 + effectiveOpen * 0.24;
+            lid.scale.y = Math.max(0.05, 1 - effectiveOpen * 0.72);
+          });
+          lowerLids.forEach((lid) => {
+            lid.position.y = -0.125 - effectiveOpen * 0.24;
+            lid.scale.y = Math.max(0.05, 1 - effectiveOpen * 0.72);
+          });
 
-          motionState.pulse *= 0.92;
-          const totalScale = (1 + motionState.pulse * 0.16) * easeFactor;
-          ribbonMesh.scale.setScalar(totalScale);
-          wireMesh.scale.setScalar(totalScale * 1.015);
+          // Standby Slits fade out when eyes open
+          slitMat.opacity = (1 - robotState.openAmount) * (0.35 + Math.sin(elapsed * 2.2) * 0.2);
 
-          const posAttr = ribbonGeo.attributes.position;
-          const arr = posAttr.array;
-          for (let i = 0; i < arr.length; i += 3) {
-            const bx = basePositions[i], by = basePositions[i + 1], bz = basePositions[i + 2];
-            const wave = Math.sin(bx * 1.8 + t * 2) * Math.cos(by * 1.8 + t) * 0.1 * amp;
-            arr[i] = bx + wave;
-            arr[i + 1] = by + wave * 0.7;
-            arr[i + 2] = bz + Math.sin(bz * 2 + t * 2) * 0.08 * amp;
+          // Hovering & Breathing Physics
+          const breathSpeed = robotState.awake ? 2.4 : 1.3;
+          const breathAmp = robotState.awake ? 0.12 : 0.08;
+          bodyGroup.position.y = Math.sin(elapsed * breathSpeed) * breathAmp;
+
+          // Shoulder Pauldrons Expand Outward on Wake
+          const shoulderOffset = 1.12 + robotState.openAmount * 0.18;
+          leftShoulder.position.x = -shoulderOffset;
+          rightShoulder.position.x = shoulderOffset;
+          leftShoulder.rotation.z = robotState.openAmount * 0.12;
+          rightShoulder.rotation.z = -robotState.openAmount * 0.12;
+
+          // Chest Core & Rim Light Emissive Ignition
+          const baseGlow = robotState.awake ? 2.1 : 0.35 + Math.sin(elapsed * 2) * 0.15;
+          accentGlowMat.emissiveIntensity = baseGlow + (robotState.hoveringRobot ? 0.5 : 0);
+          accentRimLight.intensity = (robotState.awake ? 2.8 : 1.2) + (robotState.hoveringRobot ? 0.8 : 0);
+
+          // Expanding Chest Pulse Ring on Wake
+          if (robotState.pulseWave > 0.01) {
+            robotState.pulseWave *= 0.92;
+            const s = 1 + (1 - robotState.pulseWave) * 4.5;
+            pulseRing.scale.setScalar(s);
+            pulseRingMat.opacity = robotState.pulseWave * 0.85;
+          } else {
+            pulseRingMat.opacity = 0;
           }
-          posAttr.needsUpdate = true;
 
-          sculptureGroup.rotation.y += (t * 0.5 + motionState.mouseX * 0.5 + motionState.dragRotY - sculptureGroup.rotation.y) * 0.08;
-          sculptureGroup.rotation.x += (Math.sin(t) * 0.22 - motionState.mouseY * 0.32 + motionState.dragRotX - sculptureGroup.rotation.x) * 0.08;
+          // Continuous Spin Momentum after Mouse/Touch Drag
+          if (!robotState.isDragging) {
+            robotState.rotY += robotState.velY;
+            robotState.velY += (robotState.cruiseVelY - robotState.velY) * 0.035;
+            robotState.rotX += robotState.velX;
+            robotState.velX *= 0.9;
+            robotState.rotX *= 0.96; // Gently settle vertical tilt back toward neutral
+          }
 
-          bead1.position.copy(bezierCurve.getPoint((motionState.frame / 120) % 1));
-          bead2.position.copy(bezierCurve.getPoint(((motionState.frame / 120) + 0.5) % 1));
+          bodyGroup.rotation.y += (robotState.rotY - bodyGroup.rotation.y) * 0.18;
+          bodyGroup.rotation.x += (robotState.rotX - bodyGroup.rotation.x) * 0.18;
 
+          // Head Orientation (subtle cursor tracking while awake)
+          const targetHeadY = robotState.awake ? robotState.mouseX * 0.45 : 0;
+          const targetHeadX = robotState.awake ? -robotState.mouseY * 0.28 : 0.22 * (1 - robotState.openAmount);
+          headGroup.rotation.y += (targetHeadY - headGroup.rotation.y) * 0.1;
+          headGroup.rotation.x += (targetHeadX - headGroup.rotation.x) * 0.1;
+
+          // Live Pupil Tracking inside Visor
+          const pupilTargetX = robotState.awake ? robotState.mouseX * 0.075 : 0;
+          const pupilTargetY = robotState.awake ? robotState.mouseY * 0.055 : 0;
+          eyePupilGroups.forEach((pg) => {
+            pg.position.x += (pupilTargetX - pg.position.x) * 0.16;
+            pg.position.y += (pupilTargetY - pg.position.y) * 0.16;
+            pg.scale.setScalar(0.75 + robotState.openAmount * 0.25);
+          });
+
+          // Subtle kinetic typography sync
           if (heroWord1 && heroWord2) {
-            const shift = Math.sin(t) * 9 * amp;
+            const shift = Math.sin(scrubAngle) * 8;
             heroWord1.style.transform = `translateX(${shift}px)`;
             heroWord2.style.transform = `translateX(${-shift * 1.1}px)`;
           }
 
           renderer.render(scene, camera);
         }
+
         animate();
       }
 
